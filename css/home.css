@@ -483,7 +483,7 @@ nav ul li a,
   gap: 20px;
   align-items: center;
   width: 120px;
-  margin-left: 250px;
+  margin-left: 320px;
 }
 
 .date {
@@ -549,6 +549,65 @@ nav ul li a,
 }
 
 /* =========================================
+   SPONSORS
+   ========================================= */
+
+.sponsors {
+  border-top: 1px solid var(--taronja-viu);
+}
+
+.sponsors-wrapper {
+  overflow: hidden;
+}
+
+.logos {
+  display: flex;
+  gap: 56px;
+  width: max-content;
+}
+
+.logos img {
+  height: 40px;
+}
+
+@keyframes sponsors-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* =========================================
+   NEWSLETTER
+   ========================================= */
+
+.newsletter {
+  display: flex;
+  gap: 40px;
+  border-top: 1px solid var(--taronja-viu);
+}
+
+.newsletter-left {
+  flex: 0 0 40%;
+}
+
+.newsletter-right {
+  flex: 1;
+  max-width: 500px;
+}
+
+.newsletter-right input {
+  width: 174%;
+  height: 40px;
+  border: 1px solid var(--marro-fosc);
+  border-radius: 8px;
+  padding: 0 15px;
+}
+
+/* =========================================
    FOOTER
    ========================================= */
 
@@ -557,7 +616,6 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   padding-top: 30px;
   padding-bottom: 30px;
 }
@@ -583,6 +641,7 @@ footer {
 .footer-center a {
   color: var(--marro-fosc);
   text-decoration: none;
+  transition: color 0.3s ease;
 }
 
 .footer-center a:hover {
